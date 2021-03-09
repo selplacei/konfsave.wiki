@@ -1,0 +1,5 @@
+Welcome to the Konfsave wiki!
+
+All pages:
+
+[[Configuring Konfsave]]
