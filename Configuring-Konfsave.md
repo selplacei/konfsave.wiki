@@ -1,5 +1,3 @@
-# Configuring Konfsave
-
 ## konfsave.ini
 
 Konfsave configuration is done using the `konfsave.ini` file, which is stored in `$XDG_CONFIG_HOME/konfsave` by default (usually, this is `~/.config/konfsave/konfsave.ini`).
