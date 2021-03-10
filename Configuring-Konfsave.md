@@ -14,7 +14,7 @@ A group is an identifier that stands for one or more sub-groups or individual pa
 
 Groups are defined in two sections: `[XDG_CONFIG_HOME Path Definitions]` and `[Home Directory Path Definitions]`. In both, the key is the path (relative to XDG_CONFIG_HOME or the home directory, respecitvely), and the value is a list of groups that this path should be included in. If, for example, you specify `katerc=kde-apps,my-group` under `[XDG_CONFIG_HOME Path Definitions]` and then `save-list=my-group` under `[Defaults]`, the file `~/.config/katerc` will be included even though the group `kde-apps` isn't in your save list.
 
-Group names can contain anything except a semicolon, but the standard is to use lower-skewer-case with no digits or special characters. Note that `konfsave.ini` never prepends the colon (:) to group names, but whenever groups are specified as command line options, they're prefixed with a colon; this helps tell them apart from file paths. For example, you would `konfsave save --include :gtk` rather than `konfsave save --include gtk`.
+Group names can contain anything except an equals sign, a semicolon, or a comma, but the standard is to use lower-skewer-case with no digits or special characters. Note that `konfsave.ini` never prepends the colon (:) to group names, but whenever groups are specified as command line options, they're prefixed with a colon; this helps tell them apart from file paths. For example, you would `konfsave save --include :gtk` rather than `konfsave save --include gtk`.
 
 ### Metagroups
 
